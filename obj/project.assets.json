@@ -88,11 +88,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Kolade\\Desktop\\csacad\\LibraryManagementSystem\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
+      "projectUniqueName": "c:\\Users\\Kolade\\Desktop\\csacad\\LibraryManagementSystem\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
       "projectName": "LibraryManagementSystem",
-      "projectPath": "C:\\Users\\Kolade\\Desktop\\csacad\\LibraryManagementSystem\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
+      "projectPath": "c:\\Users\\Kolade\\Desktop\\csacad\\LibraryManagementSystem\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
       "packagesPath": "C:\\Users\\Kolade\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Kolade\\Desktop\\csacad\\LibraryManagementSystem\\LibraryManagementSystem\\obj\\",
+      "outputPath": "c:\\Users\\Kolade\\Desktop\\csacad\\LibraryManagementSystem\\LibraryManagementSystem\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Kolade\\AppData\\Roaming\\NuGet\\NuGet.Config",
