@@ -8,9 +8,10 @@ internal class UserInterface
 {
   private readonly BooksController _booksController = new();
   private readonly MagazineController _magazineController = new();
-  private readonly NewapaperController _newspaperController = new();
+  private readonly NewspaperController _newspaperController = new();
   internal void MainMenu()
   {
+    // bool exit = false;
     while (true)
     {
       Console.Clear();
@@ -19,6 +20,11 @@ internal class UserInterface
               new SelectionPrompt<MenuOption>()
               .Title("What do you want to do next?")
               .AddChoices(Enum.GetValues<MenuOption>()));
+
+      if (choice == MenuOption.Exit)
+      {
+        return;
+      }
 
       var itemTypeChoice = AnsiConsole.Prompt(
               new SelectionPrompt<ItemType>()
@@ -29,17 +35,16 @@ internal class UserInterface
       {
         case MenuOption.ViewBooks:
           ViewItems(itemTypeChoice);
-
           break;
+
         case MenuOption.AddBook:
           AddItem(itemTypeChoice);
-
           break;
 
         case MenuOption.DeleteBook:
           DeleteItem(itemTypeChoice);
-
           break;
+
         default:
           throw new ArgumentOutOfRangeException();
       }

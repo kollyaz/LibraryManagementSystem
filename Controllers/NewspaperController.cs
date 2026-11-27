@@ -4,7 +4,7 @@ using LibraryManagementSystem.Models;
 
 namespace LibraryManagementSystem.Controllers;
 
-internal class NewapaperController : BaseController, IBaseController
+internal class NewspaperController : BaseController, IBaseController
 {
 
     public void ViewItems()
@@ -15,10 +15,9 @@ internal class NewapaperController : BaseController, IBaseController
 
         table.AddColumn("[yellow]ID[/]");
         table.AddColumn("[yellow]Title[/]");
-        table.AddColumn("[yellow]Author[/]");
-        table.AddColumn("[yellow]Category[/]");
+        table.AddColumn("[yellow]Publisher[/]");
+        table.AddColumn("[yellow]Date[/]");
         table.AddColumn("[yellow]Location[/]");
-        table.AddColumn("[yellow]Pages[/]");
 
         var newspapers = MockDatabase.LibraryItems.OfType<Newspaper>();
 
@@ -82,8 +81,8 @@ internal class NewapaperController : BaseController, IBaseController
         if (ConfirmDeletion(newspaperToDelete.Name))
         {
             DisplayMessage(MockDatabase.LibraryItems.Remove(newspaperToDelete)
-          ? "newspaper deleted successfully!"
-          : "newspaper not found.", "red");
+                ? "newspaper deleted successfully!"
+                : "newspaper not found.", "red");
         }
         else
         {

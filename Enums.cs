@@ -6,13 +6,15 @@ internal class Enums
   {
     ViewBooks,
     AddBook,
-    DeleteBook
+    DeleteBook,
+    Exit
   };
 
   internal enum ItemType
   {
     Book,
     Magazine,
-    Newspaper
+    Newspaper,
+    Back
   }
 }

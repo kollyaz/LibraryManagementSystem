@@ -16,3 +16,4 @@ C:\Users\Kolade\Desktop\csacad\LibraryManagementSystem\LibraryManagementSystem\o
 C:\Users\Kolade\Desktop\csacad\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net10.0\LibraryManagementSystem.pdb
 C:\Users\Kolade\Desktop\csacad\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net10.0\LibraryManagementSystem.genruntimeconfig.cache
 C:\Users\Kolade\Desktop\csacad\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net10.0\ref\LibraryManagementSystem.dll
+C:\Users\Kolade\Desktop\csacad\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\net10.0\LibraryManagementSystem.sourcelink.json

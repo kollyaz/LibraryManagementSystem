@@ -15,10 +15,10 @@ internal class MagazineController : BaseController, IBaseController
 
         table.AddColumn("[yellow]ID[/]");
         table.AddColumn("[yellow]Title[/]");
-        table.AddColumn("[yellow]Author[/]");
-        table.AddColumn("[yellow]Category[/]");
+        table.AddColumn("[yellow]Publisher[/]");
+        table.AddColumn("[yellow]Date[/]");
+        table.AddColumn("[yellow]Issue Number[/]");
         table.AddColumn("[yellow]Location[/]");
-        table.AddColumn("[yellow]Pages[/]");
 
         var magazines = MockDatabase.LibraryItems.OfType<Magazine>();
 
@@ -57,7 +57,6 @@ internal class MagazineController : BaseController, IBaseController
             var newmagazine = new Magazine(MockDatabase.LibraryItems.Count + 1, title, publisher, location, publishDate, issueNumber);
             MockDatabase.LibraryItems.Add(newmagazine);
             DisplayMessage("Magazine added successfully!", "green");
-
         }
 
 
@@ -86,8 +85,8 @@ internal class MagazineController : BaseController, IBaseController
         if (ConfirmDeletion(magazineToDelete.Name))
         {
             DisplayMessage(MockDatabase.LibraryItems.Remove(magazineToDelete)
-              ? "Magazine deleted successfully![/]"
-              : "Magazine not found.[/]", "red");
+                    ? "Magazine deleted successfully![/]"
+                    : "Magazine not found.[/]", "red");
         }
         else
         {
